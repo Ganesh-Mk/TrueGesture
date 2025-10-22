@@ -1,0 +1,109 @@
+.signlang_detection-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.signlang_webcam {
+  width: 640px;
+  height: 480px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+}
+
+.signlang_canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 640px;
+  height: 480px;
+  pointer-events: none;
+}
+
+.signlang_data-container {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: rgba(0, 0, 0, 0.7);
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.signlang_data-container button {
+  padding: 8px 16px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.signlang_data-container button:hover {
+  background: #0056b3;
+}
+
+.signlang_data {
+  text-align: center;
+}
+
+.gesture_output {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 8px;
+  background: #ddd;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress-bar div {
+  height: 100%;
+  background: #28a745;
+  transition: width 0.3s ease;
+}
+
+.signlang_imagelist-container {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.signlang_imagelist-container h2 {
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.signlang_image-div {
+  width: 200px;
+  height: 200px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.signlang_image-div img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.signlang_image-div h3 {
+  color: #666;
+  text-align: center;
+  padding: 20px;
+}
